@@ -3,118 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jomar Orjalisa – Developer &amp; Creator</title>
-<meta name="description" content="Computer engineering student building apps, games, and hardware. Projects, education, and contact.">
+<title>Jomar Orjalisa – Computer Engineering Student | Hardware &amp; Embedded</title>
+<meta name="description" content="Computer Engineering student focused on hardware and embedded systems. Projects, education, experience, and contact.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jomar Orjalisa – Computer Engineering Student">
+<meta property="og:description" content="Hardware and embedded systems projects, education, and contact.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e4162b'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' fill='%23fff' font-family='Arial' font-weight='900'%3EJ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-:root{
-  --bg:#eef2f6; --surface:#fff; --ink:#14213d; --muted:#51607a; --line:#cdd6e2; --accent:#2b4eff; --accent-ink:#fff;
-  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif; --body:"Instrument Sans",system-ui,sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0c1424; --surface:#131d33; --ink:#e8eefc; --muted:#9aa8c4; --line:#27344f; --accent:#7f96ff; --accent-ink:#0c1424; color-scheme:dark;}}
-:root[data-theme="dark"]{
-  --bg:#0c1424; --surface:#131d33; --ink:#e8eefc; --muted:#9aa8c4; --line:#27344f; --accent:#7f96ff; --accent-ink:#0c1424; color-scheme:dark;}
+:root{--black:#000;--coal:#140d0e;--panel:#1b1213;--line:#3a2427;--white:#f6efee;--mute:#b9a5a6;--red:#e4162b;--red-hot:#ff3b4e;--red-deep:#8f0b19;--head:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--body:"Figtree",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+body{margin:0;background:var(--black);color:var(--white);font:400 1.0625rem/1.65 var(--body)}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
-h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0}
-h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;letter-spacing:-.02em}
-h3{font-size:1.35rem;font-weight:500}
-section{padding:5rem 0}
-.lede{color:var(--muted);max-width:56ch;margin:.75rem 0 2.5rem}
-.btn{display:inline-block;padding:.75rem 1.25rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn:hover{transform:translateY(-2px)}
+:focus-visible{outline:3px solid var(--red-hot);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:.95}
+h2{font-size:clamp(2.6rem,7vw,4.5rem);font-weight:900;text-transform:uppercase;letter-spacing:.01em}
+h2::after{content:"";display:block;width:4.5rem;height:.4rem;background:var(--red);margin-top:.6rem}
+h3{font-size:1.7rem;font-weight:700}
+section{padding:5.5rem 0}
+.kicker{margin:0 0 .6rem;font-weight:600;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red-hot)}
+.lede{color:var(--mute);max-width:56ch;margin:1.25rem 0 2.5rem}
+.btn{display:inline-flex;align-items:center;gap:.75rem;padding:.85rem 1.5rem;font-weight:600;text-decoration:none;border:2px solid var(--red);color:var(--white);background:transparent;transition:background .15s,color .15s}
+.btn.primary{background:var(--red);color:#fff}
+.btn:hover{background:var(--red-hot);border-color:var(--red-hot);color:#000}
 button{font:inherit;color:inherit;cursor:pointer}
-
-/* header */
-header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--red)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.75rem}
-.logo{font:800 1.25rem var(--head);text-decoration:none}
-nav ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;color:var(--muted);font-weight:600}
-nav a:hover{color:var(--ink)}
-.tools{display:flex;gap:.5rem}
-.tools button{border:1px solid var(--line);background:var(--surface);border-radius:.5rem;padding:.4rem .8rem}
-#menu{display:none}
-@media (max-width:760px){
-  #menu{display:inline-block}
-  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:1rem 1.25rem}
-  nav.open{display:block}
-  nav ul{flex-direction:column}
-}
-
-/* hero */
-.hero{padding:4rem 0 5rem}
-.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center}
-@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero h1{font-size:clamp(3rem,10vw,6.5rem);font-weight:800;letter-spacing:-.04em}
-.hero p{font-size:1.2rem;color:var(--muted);max-width:44ch;margin:1.25rem 0 2rem}
-.cta{display:flex;gap:.75rem;flex-wrap:wrap}
-.sheet{background:var(--surface);border:2px solid var(--ink);border-radius:.75rem;padding:1.25rem 1.5rem;box-shadow:8px 8px 0 var(--accent)}
-.sheet h2{font-size:1rem;font-weight:500;letter-spacing:0;margin-bottom:.75rem;color:var(--muted)}
-.sheet dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.25rem}
-.sheet dt{color:var(--muted)}
-.sheet dd{margin:0;font-weight:600}
-.dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:#1fa971;margin-right:.4rem}
-
-/* projects */
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.5rem}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;overflow:hidden;display:flex;flex-direction:column}
-.thumb{aspect-ratio:16/9;display:grid;place-items:center;font:800 2.5rem var(--head);color:var(--accent-ink);background:var(--accent)}
-.card:nth-child(2) .thumb{background:#0f8b8d;color:#fff}
-.card:nth-child(3) .thumb{background:#8a4fff;color:#fff}
-.card:nth-child(4) .thumb{background:#e07a1f;color:#fff}
-.card-body{padding:1.25rem 1.25rem 1.5rem;display:flex;flex-direction:column;gap:.75rem;flex:1}
-.status{font-size:.875rem;font-weight:600;color:var(--muted)}
+.logo{font:900 1.9rem var(--head);text-decoration:none;color:var(--red)}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--mute);font-weight:600;padding-bottom:.2rem}
+nav a:hover{color:var(--red-hot)}
+nav a.active{color:var(--white);box-shadow:0 2px 0 var(--red)}
+#menu{display:none;border:2px solid var(--red);background:transparent;padding:.35rem .85rem}
+@media (max-width:860px){#menu{display:inline-block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--black);border-bottom:2px solid var(--red);padding:1rem 1.25rem}nav.open{display:block}nav ul{flex-direction:column}}
+.hero{padding:2.5rem 0 4.5rem;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 4rem,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/4rem 100%;opacity:.3;pointer-events:none}
+.hero .wrap{position:relative}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem;color:var(--mute);font-weight:600}
+.live{display:inline-flex;align-items:center}
+.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--red-hot);margin-right:.6rem;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,59,78,.6)}70%,100%{box-shadow:0 0 0 .6rem transparent}}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.profile{justify-self:start}}
+.hero h1{font-size:clamp(4.5rem,15vw,11rem);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:.85}
+.hero h1 span{display:block;color:var(--red)}
+.bio{font-size:1.25rem;color:var(--mute);max-width:42ch;margin:1.75rem 0 2.25rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap}
+.profile{margin:0;justify-self:end;width:100%;max-width:270px;position:relative}
+.profile::before{content:"";position:absolute;inset:1rem -1rem -1rem 1rem;background:var(--red)}
+.portrait{position:relative;display:block;width:100%;height:auto;background:var(--panel);filter:grayscale(.2) contrast(1.05)}
+.profile figcaption{position:relative;display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;color:var(--mute)}
+.profile figcaption strong{color:var(--white);font-weight:600}
+.highlight{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem;margin-top:3.5rem;padding:1.25rem 1.5rem;background:var(--red);color:#fff;text-decoration:none}
+.highlight .tag{font-weight:600;background:#000;padding:.1rem .7rem}
+.highlight strong{font:700 1.6rem var(--head)}
+.highlight .go{margin-left:auto;font-weight:600}
+.highlight:hover{background:var(--red-hot);color:#000}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.75rem}
+.card{background:var(--coal);border:1px solid var(--line);border-top:6px solid var(--red);display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--red-deep)}
+.card img,.card .ph{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--panel)}
+.card .ph{display:grid;place-items:center;font:900 3.5rem var(--head);color:var(--red);text-transform:uppercase}
+.card-body{padding:1.25rem 1.25rem 1.5rem;display:flex;flex-direction:column;gap:.8rem;flex:1}
+.status{color:var(--red-hot);font-weight:600;font-size:.95rem}
+.card p{margin:0;color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;margin:0;list-style:none}
-.tags li{font-size:.85rem;border:1px solid var(--line);border-radius:99px;padding:.1rem .65rem}
-details summary{cursor:pointer;font-weight:600;color:var(--accent)}
-details p{margin:.5rem 0 0;color:var(--muted)}
-.card a.link{margin-top:auto;font-weight:600}
-
-/* about */
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-@media (max-width:760px){.about-grid{grid-template-columns:1fr}}
-.skills{display:grid;gap:1rem}
-.skill{border-left:4px solid var(--accent);padding-left:1rem}
-.skill h3{font-size:1.1rem}
-.skill p{margin:0;color:var(--muted)}
-
-/* education timeline: real sequence */
+.tags li{font-size:.85rem;border:1px solid var(--line);color:var(--white);padding:.1rem .65rem}
+details summary{cursor:pointer;font-weight:600;color:var(--red-hot)}
+details p{margin-top:.6rem}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}
+@media (max-width:800px){.about-grid{grid-template-columns:1fr}}
+.about-grid p{color:var(--mute)}
+.skills{display:grid;gap:1rem;align-content:start}
+.skill{background:var(--coal);border-left:6px solid var(--red);padding:1rem 1.25rem}
+.skill h3{font-size:1.4rem}
+.skill p{margin:.2rem 0 0;color:var(--mute)}
 .timeline{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:2px solid var(--line)}
-.timeline li{position:relative;padding:0 0 2rem 1rem}
-.timeline li::before{content:"";position:absolute;left:-2.05rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--accent)}
-.timeline time{color:var(--muted);font-weight:600}
-.timeline p{margin:.15rem 0 0;color:var(--muted)}
-
-/* certificates */
-.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.5rem}
-.cert{border:1px solid var(--line);background:var(--surface);border-radius:.75rem;overflow:hidden;display:flex;flex-direction:column}
-.cert-img{display:block;aspect-ratio:4/3;background:var(--bg);border-bottom:1px solid var(--line)}
+.timeline li{position:relative;padding:0 0 2.25rem 1rem}
+.timeline li::before{content:"";position:absolute;left:-2.1rem;top:.35rem;width:.85rem;height:.85rem;background:var(--black);border:3px solid var(--red-hot)}
+.timeline time{color:var(--red-hot);font-weight:600}
+.timeline p{margin:.2rem 0 0;color:var(--mute)}
+.alt{background:var(--coal);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.75rem}
+.cert{border:1px solid var(--line);background:var(--black);display:flex;flex-direction:column}
+.cert-img{display:block;aspect-ratio:4/3;background:var(--panel);border-bottom:1px solid var(--line)}
 .cert-img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .cert-body{padding:1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
-.cert .badge{font-weight:600;color:var(--accent)}
-.cert p{margin:0;color:var(--muted)}
-.cert-links{display:flex;gap:1rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem;font-weight:600}
-
-/* contact */
+.cert .badge{font-weight:600;color:var(--red-hot)}
+.cert p{margin:0;color:var(--mute)}
+.cert h3{font-size:1.5rem}
+.cert-links{display:flex;gap:1rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem;font-weight:600}
+.cert-links a{color:var(--red-hot)}
 .contact{text-align:center}
-.contact h2{font-size:clamp(2.25rem,7vw,4.5rem)}
-.contact .row{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;margin:1.5rem 0}
-.social{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap}
-footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.95rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.contact-card{max-width:760px;margin:0 auto;padding:2.5rem 2rem;background:var(--coal);border:1px solid var(--line);border-top:6px solid var(--red)}
+.contact-card h2{font-size:clamp(2.6rem,7vw,4.5rem)}
+.contact-card h2::after{margin:.6rem auto 0}
+.contact-card .lede{margin:1.25rem auto 2rem;max-width:48ch}
+.c-list{display:grid;gap:1rem;text-align:left}
+.c-row{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:var(--black);border:1px solid var(--line);border-left:6px solid var(--red)}
+.c-icon{flex:none;width:2.75rem;height:2.75rem;display:grid;place-items:center;color:var(--red-hot);border:2px solid var(--red)}
+.c-icon svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.c-label{display:block;font-weight:600;font-size:.9rem;color:var(--red-hot)}
+.c-value{display:block;font:700 1.4rem/1.2 var(--head);color:var(--white);text-decoration:none;word-break:break-word}
+.c-copy{margin-left:auto;padding:.5rem 1rem;border:2px solid var(--red);background:transparent;color:var(--white);font-weight:600}
+.c-copy:hover{background:var(--red-hot);border-color:var(--red-hot);color:#000}
+.social{display:flex;gap:1rem;justify-content:center;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.social a{width:2.75rem;height:2.75rem;display:grid;place-items:center;border:2px solid var(--red);color:var(--white)}
+.social a:hover{background:var(--red-hot);border-color:var(--red-hot);color:#000}
+.social svg{width:1.15rem;height:1.15rem;fill:currentColor}
+footer{background:#000;border-top:2px solid var(--red);padding:1.5rem 0;color:var(--mute);font-size:.95rem}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.foot strong{color:var(--red-hot);font-weight:600}
+.to-top{flex:none;width:2.75rem;height:2.75rem;display:grid;place-items:center;border:2px solid var(--red);color:var(--red-hot);transition:background .15s,color .15s}
+.to-top:hover{background:var(--red-hot);border-color:var(--red-hot);color:#000}
+.to-top svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .sr{position:absolute;left:-999px}
-.sr:focus{left:1rem;top:1rem;background:var(--surface);padding:.5rem 1rem;z-index:20}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.sr:focus{left:1rem;top:1rem;background:var(--red);color:#fff;padding:.5rem 1rem;z-index:20}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.card,.to-top{transition:none}.dot{animation:none}.js .reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -128,224 +141,218 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem
         <li><a href="#projects">Work</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#certificates">Certificates</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <div class="tools">
-      <button id="theme" type="button" aria-label="Toggle dark mode">Dark</button>
-      <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    </div>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
 </header>
 
 <main id="main">
-<section class="hero" id="home">
-  <div class="wrap hero-grid">
-    <div>
-      <h1>Jomar E. Orjalisa</h1>
-      <p>I build mobile apps, desktop tools, and hardware projects. Based in your city, country. I learn by making things.</p>
-      <div class="cta">
-        <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn" href="assets/resume.pdf">Download résumé</a>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-top">
+        <span>Computer Engineering student</span>
+        <span class="live"><span class="dot"></span>Open to internships</span>
+      </div>
+      <div class="hero-grid">
+        <div>
+          <h1>Jomar E.<span>Orjalisa.</span></h1>
+          <p class="bio">Computer Engineering student focused on hardware, microcontrollers, and circuits. Looking for an internship in embedded systems or electronics. Based in the Philippines.</p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">Explore projects ↗</a>
+            <a class="btn" href="assets/Jomar-Orjalisa-Resume.pdf" download="Jomar-Orjalisa-Resume.pdf">Download résumé ↓</a>
+          </div>
+        </div>
+        <figure class="profile">
+          <img class="portrait" src="assets/profile.jpg" alt="Portrait of Jomar Orjalisa">
+          <figcaption><strong>Hardware &amp; embedded</strong><span>jomar.</span></figcaption>
+        </figure>
+      </div>
+      <a class="highlight" href="#certificates">
+        <span class="tag">Latest certificate</span>
+        <strong>CompTIA Cybersecurity Analyst (CySA+) CS0-003</strong>
+        <span>Coursera · November 10, 2026</span>
+        <span class="go">View certificates ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <p class="kicker reveal">01 / Work</p>
+      <h2 class="reveal">Selected projects</h2>
+      <p class="lede">A robot, a research prototype, and a game built in assembly.</p>
+      <div class="projects">
+        <article class="card reveal">
+          <img src="assets/sumobot.jpg" alt="Sumobot" loading="lazy">
+          <div class="card-body">
+            <span class="status">Robotics · Hardware project</span>
+            <h3>Sumobot</h3>
+            <p>An autonomous robot built to push opponents out of the ring, controlled by an Arduino Uno.</p>
+            <ul class="tags"><li>Arduino Uno</li><li>Ultrasonic sensor</li><li>IR sensor</li><li>L298N</li></ul>
+            <details><summary>Features and details</summary><p>Built on an Arduino Uno with a Sensor Shield v5.0. An ultrasonic sensor and an IR sensor feed the controller, and an L298N motor driver runs the DC motor. Powered by a lithium battery.</p></details>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="assets/smart-transit.jpg" alt="Smart Transit app" loading="lazy">
+          <div class="card-body">
+            <span class="status">Research project · Prototype</span>
+            <h3>Smart Transit</h3>
+            <p>A mobile tracking prototype for shuttle vans, designed to show commuters a van’s location, estimated arrival time, and available seats.</p>
+            <ul class="tags"><li>GPS tracking</li><li>GSM / SMS backup</li><li>IoT</li><li>AI ETA prediction</li></ul>
+            <details><summary>Features and details</summary><p>The design pairs an onboard GPS device with a mobile app. Commuters choose a trip direction between Silago Terminal and Sogod Terminal, then see the route and van on a map along with passenger capacity, estimated arrival, and speed. A GSM module is included to send SMS location updates when the internet is down. Built for shuttle van routes in Southern Leyte.</p></details>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="assets/dodge-this.png" alt="Dodge THIS! gameplay screenshot" loading="lazy">
+          <div class="card-body">
+            <span class="status">Game development · 8086 Assembly</span>
+            <h3>Dodge THIS!</h3>
+            <p>A retro survival game where you dodge moving blocks for as long as you can, written in 8086 Assembly.</p>
+            <ul class="tags"><li>8086 Assembly</li><li>EMU8086</li><li>ASCII graphics</li></ul>
+            <details><summary>Features and details</summary><p>Move the player up and down with the arrow keys to avoid moving obstacles. The game spawns obstacles, detects collisions, shows a score for how long you survived, and ends with a Game Over screen. Graphics are drawn in text mode using BIOS interrupts (INT 10h), and it runs in the EMU8086 emulator. Built together with Xiandre U. Cruzada.</p></details>
+          </div>
+        </article>
       </div>
     </div>
-    <aside class="sheet" aria-label="Quick facts">
-      <h2>Quick facts</h2>
-      <dl>
-        <dt>Role</dt><dd>Computer Engineering student</dd>
-        <dt>School</dt><dd>Your University, 2027</dd>
-        <dt>Stack</dt><dd>Flutter, C#, Godot, Arduino</dd>
-        <dt>Status</dt><dd><span class="dot"></span>Open to internships</dd>
-      </dl>
-    </aside>
-  </div>
-</section>
+  </section>
 
-<section id="projects">
-  <div class="wrap">
-    <h2>Selected projects.</h2>
-    <p class="lede">Apps, desktop tools, and games across mobile, desktop, and the web.</p>
-    <div class="projects">
-      <article class="card">
-        <div class="thumb" aria-hidden="true">App</div>
-        <div class="card-body">
-          <span class="status">Personal finance · GitHub only</span>
-          <h3>Project One</h3>
-          <p>One sentence on what this app does and who it is for.</p>
-          <ul class="tags"><li>Flutter</li><li>Dart</li><li>SQLite</li></ul>
-          <details><summary>Features and details</summary><p>List the main features, how data is stored, and what is still missing. Be specific and honest about the project’s stage.</p></details>
-          <a class="link" href="https://github.com/your-username/project-one">View repository</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb" aria-hidden="true">GWA</div>
-        <div class="card-body">
-          <span class="status">Academic planning · GitHub only</span>
-          <h3>Project Two</h3>
-          <p>A calculator or planner that solves one clear problem.</p>
-          <ul class="tags"><li>Flutter</li><li>Provider</li></ul>
-          <details><summary>Features and details</summary><p>Describe the key calculations, storage, and export options.</p></details>
-          <a class="link" href="https://github.com/your-username/project-two">View repository</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb" aria-hidden="true">♪</div>
-        <div class="card-body">
-          <span class="status">Music and audio · Working MVP</span>
-          <h3>Project Three</h3>
-          <p>A desktop tool that turns an input into something useful.</p>
-          <ul class="tags"><li>C#</li><li>.NET</li><li>Windows Forms</li></ul>
-          <details><summary>Features and details</summary><p>Explain the workflow from input to export and what works best.</p></details>
-          <a class="link" href="https://github.com/your-username/project-three">View repository</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="thumb" aria-hidden="true">Game</div>
-        <div class="card-body">
-          <span class="status">Game development · Playable prototype</span>
-          <h3>Project Four</h3>
-          <p>A short description of the game and its core mechanic.</p>
-          <ul class="tags"><li>Godot</li><li>2D</li><li>HTML5</li></ul>
-          <details><summary>Features and details</summary><p>Mention controls, what is playable, and what you are still refining.</p></details>
-          <a class="link" href="https://your-username.itch.io/your-game">Play on itch.io</a>
-        </div>
-      </article>
+  <section id="about" class="alt">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <p class="kicker">02 / About</p>
+        <h2>Learning by building</h2>
+        <p class="lede">I like figuring out how things work, from the code on a screen to the circuit behind it. I enjoy taking an idea apart and turning it into something that runs.</p>
+        <p>I’m looking for an internship where I can contribute, learn from a team, and grow my skills in hardware, embedded systems, and system design.</p>
+      </div>
+      <div class="skills reveal">
+        <div class="skill"><h3>Embedded and electronics</h3><p>Arduino, ESP32, sensors and motor drivers, Proteus 8</p></div>
+        <div class="skill"><h3>Low-level programming</h3><p>8086 Assembly</p></div>
+        <div class="skill"><h3>Cybersecurity</h3><p>CompTIA CySA+ coursework</p></div>
+        <div class="skill"><h3>Software basics</h3><p>HTML, PHP</p></div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="about">
-  <div class="wrap about-grid">
-    <div>
-      <h2>An engineer in the making.</h2>
-      <p class="lede">I like understanding how things work, then figuring out how to build them. From a mobile app to a circuit or a game system, I enjoy taking an idea apart and bringing it to life.</p>
-      <p>I’m looking for an internship where I can contribute, learn from a team, and use my skills in software and system design.</p>
-    </div>
-    <div class="skills">
-      <div class="skill"><h3>Web development</h3><p>HTML, PHP, Bootstrap</p></div>
-      <div class="skill"><h3>Mobile apps</h3><p>Flutter, Dart</p></div>
-      <div class="skill"><h3>Game development</h3><p>Godot 4, game logic</p></div>
-      <div class="skill"><h3>Hardware and systems</h3><p>Arduino, ESP32, KiCad, 8086 Assembly</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="education">
-  <div class="wrap">
-    <h2>Education.</h2>
-    <p class="lede">Building a foundation in computer engineering.</p>
-    <ol class="timeline">
+  <section id="education">
+    <div class="wrap">
+      <p class="kicker reveal">03 / Education</p>
+      <h2 class="reveal">Education</h2>
+      <p class="lede">Building a foundation in computer engineering.</p>
+      <ol class="timeline reveal">
         <li><time>2023 – 2027 (Expected)</time><h3>Bachelor of Science in Computer Engineering</h3><p>Southern Leyte State University, Sogod, Southern Leyte</p></li>
-        <li><time>2021 – 2023</time><h3>Senior High School, TVL – Cookery</h3><p>Anahawan National High School, Anahawan Bato, Leyte</p></li>
-        <li><time>2017 – 2021</time><h3>Secondary Education</h3><p>Anahawan National High School, Anahawan, Bato, Leyte</p></li>
-        <li><time>2011 – 2017</time><h3>Primary Education</h3><p>Anahawan Central School, Anahawan, Bato, Leyte</p></li>
-    </ol>
-  </div>
-</section>
+        <li><time>2018 – 2020</time><h3>Senior High School, TVL – Cookery</h3><p>Anahawan National High School, Anahawan, Bato, Leyte</p></li>
+        <li><time>2014 – 2018</time><h3>Secondary Education</h3><p>Anahawan National High School, Anahawan, Bato, Leyte</p></li>
+        <li><time>2008 – 2014</time><h3>Primary Education</h3><p>Anahawan Central School, Anahawan, Bato, Leyte</p></li>
+      </ol>
+    </div>
+  </section>
 
-<section id="certificates">
-  <div class="wrap">
-    <h2>Certificates.</h2>
-    <p class="lede">Competition recognition and completed courses.</p>
-    <div class="certs">
-      <article class="cert">
-  <a class="cert-img" href="assets/coursera-1.pdf"><img src="assets/coursera-1.jpg" alt="Coursera certificate, course title"></a>
-  <div class="cert-body">
-    <span class="badge">Completed</span>
-    <h3>CompTIA Cybersecurity Analyst (CySA+) CS0-003</h3>
-    <p>Coursera · November 10, 2026</p>
-    <div class="cert-links">
-      <a href="assets/coursera-1.pdf">View certificate (PDF)</a>
-      <a href="https://coursera.org/verify/YOUR-CODE">Verify on Coursera</a>
+  <section id="experience" class="alt">
+    <div class="wrap">
+      <p class="kicker reveal">04 / Experience</p>
+      <h2 class="reveal">Experience</h2>
+      <p class="lede">Work experience outside the classroom.</p>
+      <ol class="timeline reveal">
+        <li><time>2022 – 2023</time><h3>Sales Encoder</h3><p>Rose Aquarius Merchandising, Mandaue City, Cebu</p><p>Encoded sales transactions and orders into company records, with a focus on accuracy.</p></li>
+        <li><time>2020 – 2022</time><h3>Salesman</h3><p>Rose Aquarius Merchandising, Mandaue City, Cebu</p><p>Sold the company’s products and handled customer orders, building communication and customer-service skills.</p></li>
+      </ol>
     </div>
-  </div>
-</article>
+  </section>
 
-<article class="cert">
-  <a class="cert-img" href="assets/coursera-2.pdf"><img src="assets/coursera-2.jpg" alt="Coursera certificate, course title"></a>
-  <div class="cert-body">
-    <span class="badge">Completed</span>
-    <h3>CompTIA CYSA+ CS0-003: Security Operations</h3>
-    <p>Coursera · November 10, 2026</p>
-    <div class="cert-links">
-      <a href="assets/coursera-2.pdf">View certificate (PDF)</a>
+  <section id="certificates">
+    <div class="wrap">
+      <p class="kicker reveal">05 / Certificates</p>
+      <h2 class="reveal">Certificates</h2>
+      <p class="lede">Completed courses and credentials.</p>
+      <div class="certs">
+        <article class="cert reveal">
+          <a class="cert-img" href="assets/coursera-1.pdf"><img src="assets/coursera-1.jpg" alt="CompTIA Cybersecurity Analyst (CySA+) CS0-003 certificate" loading="lazy"></a>
+          <div class="cert-body">
+            <span class="badge">Completed</span>
+            <h3>CompTIA Cybersecurity Analyst (CySA+) CS0-003</h3>
+            <p>Coursera · November 10, 2026</p>
+            <div class="cert-links"><a href="assets/coursera-1.pdf">View certificate (PDF)</a></div>
+          </div>
+        </article>
+        <article class="cert reveal">
+          <a class="cert-img" href="assets/coursera-2.pdf"><img src="assets/coursera-2.jpg" alt="CompTIA CySA+ CS0-003: Security Operations certificate" loading="lazy"></a>
+          <div class="cert-body">
+            <span class="badge">Completed</span>
+            <h3>CompTIA CySA+ CS0-003: Security Operations</h3>
+            <p>Coursera · November 10, 2026</p>
+            <div class="cert-links"><a href="assets/coursera-2.pdf">View certificate (PDF)</a></div>
+          </div>
+        </article>
+        <article class="cert reveal">
+          <a class="cert-img" href="assets/cybersecurity-intro.pdf"><img src="assets/cybersecurity-intro.jpg" alt="Introduction to Cybersecurity certificate" loading="lazy"></a>
+          <div class="cert-body">
+            <span class="badge">Completed</span>
+            <h3>Introduction to Cybersecurity</h3>
+            <p>Coursera · October 09, 2026</p>
+            <div class="cert-links"><a href="assets/cybersecurity-intro.pdf">View certificate (PDF)</a></div>
+          </div>
+        </article>
+      </div>
     </div>
-  </div>
-</article>
+  </section>
 
-<article class="cert">
-  <a class="cert-img" href="assets/cybersecurity-intro.pdf"><img src="assets/cybersecurity-intro.jpg" alt="Introduction to Cybersecurity certificate"></a>
-  <div class="cert-body">
-    <span class="badge">Completed</span>
-    <h3>Introduction to Cybersecurity</h3>
-    <p>Issuer name · October 09, 2026</p>
-    <div class="cert-links">
-      <a href="assets/cybersecurity-intro.pdf">View certificate (PDF)</a>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <h2>Ready to start something?</h2>
+        <p class="lede">I’m looking for an internship where I can contribute and grow. Feel free to reach out directly.</p>
+        <div class="c-list">
+          <div class="c-row">
+            <span class="c-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <span class="c-text"><span class="c-label">Email address</span><a class="c-value" href="mailto:jomarorjalisa123@gmail.com">jomarorjalisa123@gmail.com</a></span>
+            <button class="c-copy" id="copy" type="button">Copy</button>
+          </div>
+          <div class="c-row">
+            <span class="c-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <span class="c-text"><span class="c-label">Phone number</span><span class="c-value">+63 9387275064</span></span>
+          </div>
+          <div class="c-row">
+            <span class="c-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span class="c-text"><span class="c-label">Location</span><span class="c-value">Brgy. Anahawan, Bato, Leyte</span></span>
+          </div>
+        </div>
+        <div class="social">
+          <a href="https://www.facebook.com/jomarskie.orjalisa" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.linkedin.com/in/jomar-orjalisa-9ab8b6453/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://github.com/your-username" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        </div>
+      </div>
     </div>
-  </div>
-</article>
-      
-    </div>
-  </div>
-</section>
-
-<section id="beyond">
-  <div class="wrap">
-    <h2>Beyond the code.</h2>
-    <p class="lede">When I’m not building, I’m creating. On YouTube I share tech, personal projects, and gaming.</p>
-    <a class="btn" href="https://www.youtube.com/@yourchannel">Watch on YouTube</a>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Let’s build something useful.</h2>
-    <p class="lede" style="margin-inline:auto">Looking for a curious developer to join your team?</p>
-    <div class="row">
-      <a class="btn primary" href="mailto:you@example.com">you@example.com</a>
-      <button class="btn" id="copy" type="button">Copy email</button>
-    </div>
-    <div class="social">
-      <a href="https://github.com/your-username">GitHub</a>
-      <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
-      <a href="https://www.youtube.com/@yourchannel">YouTube</a>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 jomar.</span><a href="#home">Back to top</a></div>
+  <div class="wrap foot">
+    <span>© 2026 <strong>Jomar E. Orjalisa</strong> • Computer Engineering student</span>
+    <a class="to-top" href="#home" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+  </div>
 </footer>
 
 <script>
 (function(){
-  var root=document.documentElement, themeBtn=document.getElementById('theme');
-  function isDark(){
-    var t=root.getAttribute('data-theme');
-    return t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
-  }
-  function label(){themeBtn.textContent=isDark()?'Light':'Dark';}
-  themeBtn.addEventListener('click',function(){
-    root.setAttribute('data-theme',isDark()?'light':'dark');label();
-  });
-  label();
-
-  var menu=document.getElementById('menu'), nav=document.getElementById('nav');
-  menu.addEventListener('click',function(){
-    var open=nav.classList.toggle('open');
-    menu.setAttribute('aria-expanded',open);
-  });
-  nav.addEventListener('click',function(e){
-    if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}
-  });
-
+  var menu=document.getElementById('menu'),nav=document.getElementById('nav');
+  menu.addEventListener('click',function(){var o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});
   var copy=document.getElementById('copy');
   copy.addEventListener('click',function(){
-    var done=function(){copy.textContent='Copied';setTimeout(function(){copy.textContent='Copy email';},1800);};
-    if(navigator.clipboard){navigator.clipboard.writeText('you@example.com').then(done,done);}else{done();}
+    var done=function(){copy.textContent='Copied';setTimeout(function(){copy.textContent='Copy';},1800);};
+    if(navigator.clipboard){navigator.clipboard.writeText('jomarorjalisa123@gmail.com').then(done,done);}else{done();}
   });
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(r){r.classList.add('in');});return;}
+  var links=[].slice.call(document.querySelectorAll('nav a'));
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){spy.observe(s);});
+  var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(r){rv.observe(r);});
 })();
 </script>
 </body>
